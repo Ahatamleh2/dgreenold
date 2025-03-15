@@ -6,7 +6,7 @@
     <br>
 </h1>
 
-# zabla
+# Washington
 
 A collection of extensions for Frontend Development in VS Code.
 
