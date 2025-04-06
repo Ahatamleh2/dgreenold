@@ -6,7 +6,7 @@
     <br>
 </h1>
 
-# BountyKit
+# complicated
 
 A collection of extensions for Frontend Development in VS Code.
 
