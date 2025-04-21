@@ -6,7 +6,7 @@
     <br>
 </h1>
 
-# complicated
+# scss_helpers
 
 A collection of extensions for Frontend Development in VS Code.
 
