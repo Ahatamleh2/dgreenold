@@ -6,7 +6,7 @@
     <br>
 </h1>
 
-# scss_helpers
+# lape
 
 A collection of extensions for Frontend Development in VS Code.
 
