@@ -6,7 +6,7 @@
     <br>
 </h1>
 
-# Final
+# HopkinsPD
 
 A collection of extensions for Frontend Development in VS Code.
 
