@@ -6,7 +6,7 @@
     <br>
 </h1>
 
-# HopkinsPD
+# dgreenold
 
 A collection of extensions for Frontend Development in VS Code.
 
